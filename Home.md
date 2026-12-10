@@ -11,6 +11,6 @@ These pages cover each role in detail. Start with the page for yours.
 | [Identity and Permissions](Identity-and-Permissions) | How the bot tells SGs from players in each campaign channel, and who can do what |
 | [Character Template](Character-Template) | The sheet file format, and translating a sheet by hand or with AI |
 | [Installing and Hosting](Installing-and-Hosting) | Running the bot, server permissions, backups, and moving hosts |
-| [Roadmap](Roadmap) | Features planned after the first release |
+| [Roadmap](Roadmap) | Features planned for later versions |
 
 The code, setup files, and character template are in the [repository](https://github.com/avsamano/storypath-roller).
